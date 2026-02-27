@@ -1,0 +1,671 @@
+/* Custom styles for Manual del Nuevo Portal de Biblioteca AIEP */
+/* Adapted from curso-handoff-design with AIEP institutional branding */
+/* Audience: 55+ years - larger base font, high contrast, clear readability */
+
+/* Import Ubuntu font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+:root {
+	/* Primary colors - AIEP institutional (red/dark blue) */
+	--sl-color-accent-low: #fce8e8;
+	--sl-color-accent: #c41230;
+	--sl-color-accent-high: #1a1a4e;
+
+	/* Background colors */
+	--sl-color-bg: #ffffff;
+	--sl-color-bg-nav: #1a1a4e;
+	--sl-color-bg-sidebar: #f8f8fc;
+
+	/* Button colors */
+	--sl-color-text-accent: #c41230;
+
+	/* Text colors */
+	--sl-color-text: #1a1a4e;
+	--sl-color-text-invert: #ffffff;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #f8f9fa;
+	--sl-color-gray-2: #e9ecef;
+	--sl-color-gray-3: #dee2e6;
+	--sl-color-gray-4: #ced4da;
+	--sl-color-gray-5: #4a5568;
+	--sl-color-gray-6: #2d3748;
+	--sl-color-black: #1a1a4e;
+
+	/* Typography - Ubuntu for headings, Verdana for body */
+	--sl-font: Verdana, Geneva, sans-serif;
+	--sl-font-system: Verdana, Geneva, sans-serif;
+	--sl-font-system-mono: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', 'Liberation Mono', Menlo, Monaco, Consolas, monospace;
+
+	/* Larger base font for 55+ audience */
+	--sl-text-base: 1.125rem;
+}
+
+/* Increase base font size globally for readability */
+body {
+	font-size: 1.125rem;
+	line-height: 1.8;
+}
+
+.sl-markdown-content {
+	font-size: 1.125rem;
+	line-height: 1.8;
+}
+
+/* Dark mode adjustments */
+:root[data-theme='dark'] {
+	--sl-color-accent-low: #3a1a2a;
+	--sl-color-accent: #e85a75;
+	--sl-color-accent-high: #f0a0b0;
+	--sl-color-bg: #0f0f2a;
+	--sl-color-bg-nav: #0a0a1e;
+	--sl-color-bg-sidebar: #141432;
+	--sl-color-text: #e8e8f8;
+}
+
+:root[data-theme='dark'] body,
+:root[data-theme='dark'] .sl-markdown-content,
+:root[data-theme='dark'] .sl-markdown-content p,
+:root[data-theme='dark'] .sl-markdown-content li,
+:root[data-theme='dark'] .sl-markdown-content td {
+	color: #e8e8f8;
+}
+
+/* Headings - Ubuntu font */
+h1, h2, h3, h4, h5, h6,
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4,
+.sl-markdown-content h5,
+.sl-markdown-content h6 {
+	font-family: 'Ubuntu', sans-serif !important;
+	font-weight: 700;
+	color: var(--sl-color-black);
+}
+
+/* Site title - white on dark nav */
+.site-title {
+	font-family: 'Ubuntu', sans-serif !important;
+	font-weight: 700;
+	color: #ffffff !important;
+}
+
+/* Navigation and sidebar headings */
+nav h2,
+.sidebar-content h2,
+starlight-menu-button {
+	font-family: 'Ubuntu', sans-serif !important;
+}
+
+/* Body text color */
+body,
+.sl-markdown-content,
+.sl-markdown-content p,
+.sl-markdown-content li,
+.sl-markdown-content td {
+	color: #1a1a4e;
+}
+
+/* Hero section */
+.hero .tagline {
+	font-family: Verdana, Geneva, sans-serif;
+	color: #1a1a4e;
+	font-size: 1.2rem;
+}
+
+.hero h1 {
+	font-family: 'Ubuntu', sans-serif !important;
+	color: var(--sl-color-accent-high);
+}
+
+/* Buttons - AIEP red */
+.sl-link-button,
+a.sl-link-button {
+	background-color: #c41230 !important;
+	border-color: #c41230 !important;
+	color: #ffffff !important;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 500;
+	font-size: 1.05rem;
+}
+
+.sl-link-button:hover,
+a.sl-link-button:hover {
+	background-color: #a00f28 !important;
+	border-color: #a00f28 !important;
+}
+
+.sl-link-button[data-variant="secondary"],
+a.sl-link-button[data-variant="secondary"] {
+	background-color: transparent !important;
+	border-color: #1a1a4e !important;
+	color: #1a1a4e !important;
+}
+
+.sl-link-button[data-variant="secondary"]:hover,
+a.sl-link-button[data-variant="secondary"]:hover {
+	background-color: #f0f0fa !important;
+}
+
+/* Header/Navigation background */
+header.header {
+	background-color: var(--sl-color-bg-nav);
+}
+
+/* Link cards - WCAG AA compliant */
+.sl-link-card {
+	background-color: #ffffff;
+	border: 2px solid #1a1a4e;
+	border-radius: 8px;
+}
+
+.sl-link-card .sl-flex {
+	color: #1a1a4e;
+}
+
+.sl-link-card .card-title,
+.sl-link-card span[class*="title"],
+.sl-link-card .sl-flex > span:first-child {
+	color: #1a1a4e !important;
+	font-family: 'Ubuntu', sans-serif !important;
+	font-weight: 700;
+}
+
+.sl-link-card .card-description,
+.sl-link-card span[class*="description"],
+.sl-link-card .sl-flex > span:last-child {
+	color: #1a1a4e !important;
+	opacity: 1 !important;
+}
+
+.sl-link-card * {
+	color: #1a1a4e;
+}
+
+.sl-link-card:hover {
+	border-color: #c41230;
+	background-color: #fce8e8;
+	box-shadow: 0 4px 12px rgba(26, 26, 78, 0.15);
+}
+
+/* Dark mode cards */
+:root[data-theme='dark'] .sl-link-card {
+	background-color: #1e1e4a;
+	border-color: #e85a75;
+}
+
+:root[data-theme='dark'] .sl-link-card *,
+:root[data-theme='dark'] .sl-link-card .sl-flex,
+:root[data-theme='dark'] .sl-link-card span {
+	color: #ffffff !important;
+}
+
+:root[data-theme='dark'] .sl-link-card:hover {
+	background-color: #2a2a5a;
+	border-color: #f0a0b0;
+}
+
+/* Better list spacing */
+.sl-markdown-content ul,
+.sl-markdown-content ol {
+	margin-bottom: 1rem;
+}
+
+.sl-markdown-content li {
+	margin-bottom: 0.35rem;
+}
+
+/* Improved headings */
+.sl-markdown-content h2 {
+	margin-top: 2.5rem;
+	padding-bottom: 0.5rem;
+	border-bottom: 2px solid #1a1a4e;
+	color: #1a1a4e;
+}
+
+.sl-markdown-content h3 {
+	margin-top: 2rem;
+	color: #c41230;
+}
+
+/* Card-like blockquotes */
+.sl-markdown-content blockquote {
+	border-radius: 8px;
+	background-color: #f0f0fa;
+	border-left: 4px solid #1a1a4e;
+	padding: 1rem 1.5rem;
+}
+
+:root[data-theme='dark'] .sl-markdown-content blockquote {
+	background-color: #1e1e4a;
+	border-left-color: #e85a75;
+}
+
+/* Hero section adjustments */
+.hero {
+	padding: 3rem 0;
+}
+
+/* Navigation improvements */
+nav[aria-label="Main"] {
+	font-weight: 500;
+	font-family: 'Ubuntu', sans-serif;
+}
+
+/* Sidebar styling */
+.sidebar-content {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 1rem;
+}
+
+.sidebar-content .top-level > li > details > summary,
+.sidebar-content summary,
+.sidebar-content .large,
+.sidebar-content details > summary > div,
+.sidebar-content details > summary span,
+.sidebar-content > ul > li > details > summary {
+	color: #1a1a4e !important;
+	font-family: 'Ubuntu', sans-serif !important;
+	font-weight: 700 !important;
+}
+
+.sidebar-content,
+.sidebar-content li,
+.sidebar-content span {
+	color: #1a1a4e;
+}
+
+.sidebar-content a {
+	color: #1a1a4e;
+}
+
+.sidebar-content a:hover {
+	color: #c41230;
+}
+
+/* Dark mode sidebar */
+:root[data-theme='dark'] .sidebar-content,
+:root[data-theme='dark'] .sidebar-content li,
+:root[data-theme='dark'] .sidebar-content span,
+:root[data-theme='dark'] .sidebar-content summary,
+:root[data-theme='dark'] .sidebar-content details > summary > div,
+:root[data-theme='dark'] .sidebar-content details > summary span {
+	color: #e8e8f8 !important;
+}
+
+:root[data-theme='dark'] .sidebar-content a {
+	color: #a0aec0;
+}
+
+:root[data-theme='dark'] .sidebar-content a:hover {
+	color: #ffffff;
+}
+
+/* Footer spacing */
+footer {
+	margin-top: 3rem;
+	font-family: Verdana, Geneva, sans-serif;
+}
+
+/* Search input */
+.search-input {
+	font-family: Verdana, Geneva, sans-serif;
+}
+
+/* Pagination - Previous/Next navigation */
+.pagination-links a {
+	font-family: 'Ubuntu', sans-serif;
+	border: 2px solid #1a1a4e;
+	background-color: #ffffff;
+	border-radius: 8px;
+}
+
+.pagination-links a:hover {
+	background-color: #fce8e8;
+	border-color: #c41230;
+}
+
+.pagination-links a span {
+	color: #1a1a4e !important;
+}
+
+.pagination-links .link-title {
+	color: #1a1a4e !important;
+	font-weight: 600;
+}
+
+.pagination-links .link-page {
+	color: #c41230 !important;
+}
+
+:root[data-theme='dark'] .pagination-links a {
+	background-color: #1e1e4a;
+	border-color: #e85a75;
+}
+
+:root[data-theme='dark'] .pagination-links a span,
+:root[data-theme='dark'] .pagination-links .link-title {
+	color: #ffffff !important;
+}
+
+/* ============================================
+   INTERIOR PAGES - WCAG AA Contrast Compliance
+   ============================================ */
+
+/* Links in content */
+.sl-markdown-content a {
+	color: #c41230;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.sl-markdown-content a:hover {
+	color: #1a1a4e;
+}
+
+:root[data-theme='dark'] .sl-markdown-content a {
+	color: #f0a0b0;
+}
+
+:root[data-theme='dark'] .sl-markdown-content a:hover {
+	color: #ffffff;
+}
+
+/* Strong/Bold text */
+.sl-markdown-content strong,
+.sl-markdown-content b {
+	color: #1a1a4e;
+	font-weight: 700;
+}
+
+:root[data-theme='dark'] .sl-markdown-content strong,
+:root[data-theme='dark'] .sl-markdown-content b {
+	color: #ffffff;
+}
+
+/* Inline code */
+.sl-markdown-content code:not(pre code) {
+	background-color: #f0f0fa;
+	color: #1a1a4e;
+	padding: 0.2em 0.4em;
+	border-radius: 4px;
+	font-size: 0.9em;
+	border: 1px solid #d0d0e8;
+}
+
+:root[data-theme='dark'] .sl-markdown-content code:not(pre code) {
+	background-color: #1e1e4a;
+	color: #e8e8f8;
+	border-color: #3a3a6e;
+}
+
+/* Tables */
+.sl-markdown-content .table-container,
+.sl-markdown-content div:has(> table),
+.sl-markdown-content figure:has(> table) {
+	border: none !important;
+	background: transparent !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	width: auto !important;
+}
+
+.sl-markdown-content table {
+	border: none;
+	border-collapse: collapse;
+	width: auto;
+	max-width: 100%;
+	table-layout: auto;
+	margin: 1.5rem 0;
+	font-size: 1.05rem;
+}
+
+.sl-markdown-content th {
+	background-color: #1a1a4e;
+	color: #ffffff !important;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 600;
+	padding: 12px 16px;
+	text-align: left;
+	border: 1px solid #1a1a4e;
+}
+
+.sl-markdown-content td {
+	background-color: #ffffff;
+	color: #1a1a4e;
+	padding: 12px 16px;
+	border: 1px solid #d0d0e8;
+}
+
+.sl-markdown-content tr:nth-child(even) td {
+	background-color: #f8f8fc;
+}
+
+.sl-markdown-content tr:hover td {
+	background-color: #fce8e8;
+}
+
+:root[data-theme='dark'] .sl-markdown-content table {
+	border: none;
+}
+
+:root[data-theme='dark'] .sl-markdown-content th {
+	background-color: #1e1e4a;
+	border-color: #1e1e4a;
+}
+
+:root[data-theme='dark'] .sl-markdown-content td {
+	background-color: #0f0f2a;
+	color: #e8e8f8;
+	border-color: #2d2d5a;
+}
+
+:root[data-theme='dark'] .sl-markdown-content tr:nth-child(even) td {
+	background-color: #141432;
+}
+
+:root[data-theme='dark'] .sl-markdown-content tr:hover td {
+	background-color: #1e1e4a;
+}
+
+/* Lists with proper contrast */
+.sl-markdown-content ul li::marker,
+.sl-markdown-content ol li::marker {
+	color: #c41230;
+}
+
+.sl-markdown-content li {
+	color: #1a1a4e;
+}
+
+:root[data-theme='dark'] .sl-markdown-content li {
+	color: #e8e8f8;
+}
+
+:root[data-theme='dark'] .sl-markdown-content ul li::marker,
+:root[data-theme='dark'] .sl-markdown-content ol li::marker {
+	color: #f0a0b0;
+}
+
+/* Blockquotes in content */
+.sl-markdown-content blockquote {
+	background-color: #f0f0fa;
+	border-left: 4px solid #1a1a4e;
+	color: #1a1a4e;
+}
+
+.sl-markdown-content blockquote p {
+	color: #1a1a4e;
+}
+
+:root[data-theme='dark'] .sl-markdown-content blockquote {
+	background-color: #1e1e4a;
+	border-left-color: #e85a75;
+}
+
+:root[data-theme='dark'] .sl-markdown-content blockquote p {
+	color: #e8e8f8;
+}
+
+/* Horizontal rules */
+.sl-markdown-content hr {
+	border-color: #c41230;
+	border-width: 2px;
+	margin: 2rem 0;
+}
+
+/* Table of Contents (right sidebar) */
+.right-sidebar-container {
+	font-family: Verdana, Geneva, sans-serif;
+}
+
+.right-sidebar a {
+	color: #4a5568;
+}
+
+.right-sidebar a:hover,
+.right-sidebar a[aria-current="true"] {
+	color: #1a1a4e;
+	font-weight: 600;
+}
+
+:root[data-theme='dark'] .right-sidebar a {
+	color: #a0aec0;
+}
+
+:root[data-theme='dark'] .right-sidebar a:hover,
+:root[data-theme='dark'] .right-sidebar a[aria-current="true"] {
+	color: #ffffff;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+	font-family: Verdana, Geneva, sans-serif;
+}
+
+.breadcrumbs a {
+	color: #c41230;
+}
+
+.breadcrumbs a:hover {
+	color: #1a1a4e;
+}
+
+.breadcrumbs li:last-child {
+	color: #1a1a4e;
+	font-weight: 600;
+}
+
+:root[data-theme='dark'] .breadcrumbs a {
+	color: #f0a0b0;
+}
+
+:root[data-theme='dark'] .breadcrumbs li:last-child {
+	color: #ffffff;
+}
+
+/* Page title */
+.content-panel h1 {
+	color: #1a1a4e !important;
+	font-family: 'Ubuntu', sans-serif !important;
+}
+
+:root[data-theme='dark'] .content-panel h1 {
+	color: #ffffff !important;
+}
+
+/* Headings hierarchy */
+.sl-markdown-content h1 {
+	color: #1a1a4e;
+	font-size: 2.2rem;
+}
+
+.sl-markdown-content h2 {
+	color: #1a1a4e;
+	font-size: 1.6rem;
+	border-bottom: 2px solid #c41230;
+}
+
+.sl-markdown-content h3 {
+	color: #1a1a4e;
+	font-size: 1.35rem;
+}
+
+.sl-markdown-content h4 {
+	color: #c41230;
+	font-size: 1.15rem;
+}
+
+:root[data-theme='dark'] .sl-markdown-content h1,
+:root[data-theme='dark'] .sl-markdown-content h2,
+:root[data-theme='dark'] .sl-markdown-content h3 {
+	color: #ffffff;
+}
+
+:root[data-theme='dark'] .sl-markdown-content h4 {
+	color: #f0a0b0;
+}
+
+:root[data-theme='dark'] .sl-markdown-content h2 {
+	border-bottom-color: #e85a75;
+}
+
+/* Sidebar navigation - left */
+.sidebar-content summary,
+.sidebar-content li {
+	color: #1a1a4e;
+}
+
+.sidebar-content a[aria-current="page"] {
+	color: #1a1a4e;
+	font-weight: 700;
+	background-color: #fce8e8;
+	border-left: 3px solid #c41230;
+}
+
+:root[data-theme='dark'] .sidebar-content summary,
+:root[data-theme='dark'] .sidebar-content li {
+	color: #e8e8f8;
+}
+
+:root[data-theme='dark'] .sidebar-content a {
+	color: #a0aec0;
+}
+
+:root[data-theme='dark'] .sidebar-content a:hover {
+	color: #ffffff;
+}
+
+:root[data-theme='dark'] .sidebar-content a[aria-current="page"] {
+	color: #ffffff;
+	background-color: #1e1e4a;
+	border-left-color: #e85a75;
+}
+
+/* Search modal */
+.search-input {
+	color: #1a1a4e;
+	background-color: #ffffff;
+	border: 2px solid #1a1a4e;
+}
+
+.search-input::placeholder {
+	color: #6c757d;
+}
+
+/* Mobile menu */
+starlight-menu-button button {
+	color: #ffffff;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+	background-color: #1a1a4e;
+	color: #ffffff;
+}
+
+/* Focus states for accessibility */
+*:focus-visible {
+	outline: 3px solid #c41230;
+	outline-offset: 2px;
+}

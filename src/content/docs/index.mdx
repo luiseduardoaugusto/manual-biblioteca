@@ -1,40 +1,92 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Manual del Nuevo Portal de Biblioteca AIEP
+description: Material de capacitación para la gestión de contenido del portal de bibliotecas AIEP con Strapi
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  tagline: Aprende a gestionar el contenido del portal de bibliotecas AIEP usando el CMS Strapi. Guía paso a paso diseñada para tu equipo.
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Comenzar Capacitación
+      link: /modulo-1-introduccion/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
-      variant: minimal
+      variant: primary
+    - text: Referencia Rápida
+      link: /recursos/referencia-rapida/
+      icon: document
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-## Next steps
+## Acerca de esta Capacitación
+
+Este sitio contiene todo el material de apoyo para la capacitación sobre **Strapi**, el sistema que usamos para gestionar el contenido del portal [portal-biblioteca.aiep.cl](https://portal-biblioteca.aiep.cl/).
+
+Aquí encontrarás:
+
+- **Instrucciones paso a paso** para cada tipo de contenido
+- **Tips prácticos** para evitar errores comunes
+- **Material de referencia** para consultar después de la capacitación
+
+## Módulos de la Capacitación
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
+  <LinkCard
+    title="Módulo 1: Introducción a Strapi"
+    description="Qué es Strapi, cómo acceder al panel y visión general de la interfaz."
+    href="/modulo-1-introduccion/"
+  />
+  <LinkCard
+    title="Módulo 2: Navegación del Panel"
+    description="Content Manager, Media Library, guardar, publicar y despublicar."
+    href="/modulo-2-navegacion/"
+  />
+  <LinkCard
+    title="Módulo 3: Bibliotecas"
+    description="Gestionar la información de cada biblioteca: dirección, horarios, contacto."
+    href="/modulo-3-bibliotecas/"
+  />
+  <LinkCard
+    title="Módulo 4: Hero Banner"
+    description="Cómo cambiar la imagen principal del portal."
+    href="/modulo-4-hero-banner/"
+  />
+  <LinkCard
+    title="Módulo 5: Novedades Literarias"
+    description="Agregar y editar libros destacados con portada, autor e ISBN."
+    href="/modulo-5-novedades-literarias/"
+  />
+  <LinkCard
+    title="Módulo 6: Preguntas Frecuentes"
+    description="Administrar las preguntas y respuestas del portal."
+    href="/modulo-6-preguntas-frecuentes/"
+  />
+  <LinkCard
+    title="Módulo 7: Recursos de Información"
+    description="Gestionar los enlaces a recursos y bases de datos."
+    href="/modulo-7-recursos-informacion/"
+  />
 </CardGrid>
+
+## Recursos de Apoyo
+
+<CardGrid>
+  <LinkCard
+    title="Referencia Rápida"
+    description="Tabla resumen de todos los modelos con sus campos y valores aceptados."
+    href="/recursos/referencia-rapida/"
+  />
+  <LinkCard
+    title="Solución de Problemas"
+    description="Respuestas a los problemas más comunes al usar Strapi."
+    href="/recursos/solucion-problemas/"
+  />
+  <LinkCard
+    title="Glosario"
+    description="Términos técnicos explicados de forma simple."
+    href="/recursos/glosario/"
+  />
+</CardGrid>
+
+## Enlaces Directos
+
+- **Panel de administración (CMS):** [cmsbiblioteca.aiep.cl](https://cmsbiblioteca.aiep.cl/)
+- **Sitio web público:** [portal-biblioteca.aiep.cl](https://portal-biblioteca.aiep.cl/)
