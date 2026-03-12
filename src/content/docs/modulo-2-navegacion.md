@@ -74,7 +74,7 @@ En Strapi, hay una diferencia importante entre **guardar** y **publicar**.
 ### Publicar (Publish)
 
 - Hace que el contenido sea **visible en el sitio web público**
-- Solo el contenido publicado aparece en [portal-biblioteca.aiep.cl](https://portal-biblioteca.aiep.cl/)
+- Solo el contenido publicado aparece en [portalbibliotecas.aiep.cl](https://portalbibliotecas.aiep.cl/)
 - Haz clic en el botón **"Publish"** cuando estés seguro de que todo está correcto
 
 ### Despublicar (Unpublish)

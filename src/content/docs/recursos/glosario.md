@@ -59,7 +59,7 @@ La sección de Strapi donde se **almacenan y gestionan** todas las imágenes y a
 ## P
 
 ### Portal
-El **sitio web público** de bibliotecas AIEP ([portal-biblioteca.aiep.cl](https://portal-biblioteca.aiep.cl/)). Es lo que ven los usuarios cuando visitan la página. El contenido que gestionas en Strapi aparece aquí.
+El **sitio web público** de bibliotecas AIEP ([portalbibliotecas.aiep.cl](https://portalbibliotecas.aiep.cl/)). Es lo que ven los usuarios cuando visitan la página. El contenido que gestionas en Strapi aparece aquí.
 
 ### Publicar (Publish)
 La acción de **hacer visible** el contenido en el sitio web público. Solo el contenido publicado aparece en el portal.
@@ -72,7 +72,7 @@ El **CMS** (sistema de gestión de contenidos) que usamos para administrar el co
 ## U
 
 ### URL
-**Uniform Resource Locator.** Es la dirección de una página web. Por ejemplo, `https://portal-biblioteca.aiep.cl/` es la URL del portal de bibliotecas.
+**Uniform Resource Locator.** Es la dirección de una página web. Por ejemplo, `https://portalbibliotecas.aiep.cl/` es la URL del portal de bibliotecas.
 
 ### Upload
 **Subir** un archivo (imagen, documento) desde tu computador al CMS Strapi.
